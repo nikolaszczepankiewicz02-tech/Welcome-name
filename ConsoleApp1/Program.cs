@@ -41,7 +41,7 @@ namespace Övning1
                 {
                     Console.ForegroundColor = ConsoleColor.Green;
                     Console.WriteLine("Grattis " + namn + "!");
-                    Console.WriteLine("Du är gammal nog!");
+                    Console.WriteLine("Du är gammal nog!!");
 
                     Console.ResetColor();
 
